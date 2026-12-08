@@ -1,0 +1,44 @@
+{
+  "name": "niling-exposome-lab",
+  "private": false,
+  "version": "1.0.0",
+  "description": "NILING (逆龄) — Daily Exposome (Diet, Micro-Environments & Social Interactions) Biological Clock Simulator, Youth & Longevity Dual-Index Tracker, and Dual-Mode AI Rejuvenation Planner.",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aicuc/niling.git"
+  },
+  "homepage": "https://niling.hicuc.com/",
+  "keywords": [
+    "exposome",
+    "longevity",
+    "biological-clock",
+    "rejuvenation",
+    "epigenetic-age",
+    "bio-wellness",
+    "react",
+    "typescript",
+    "health-simulator",
+    "ai-health"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "lucide-react": "^0.469.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "~5.6.2",
+    "vite": "^6.0.5",
+    "vitest": "^2.1.8"
+  }
+}
